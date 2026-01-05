@@ -1,0 +1,195 @@
+.desktop{
+    display: none;
+}
+.mobil{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.mobil > *{
+    cursor: pointer;
+}
+.contact{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    gap: 20px;
+    font-family: Arial;
+}
+.contact p,i{
+    color: #646060;
+}
+#phone {
+    border-left: 1px solid #646060;
+    border-right: 1px solid #646060;
+    padding: 0px 10px 0 10px;
+}
+#logo img{
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    padding: 10px;
+}
+.main-bg{
+    background: #f0eeee;
+}
+.main-cash{
+    background: #9b39e5;
+    max-width: 800px;
+    border-radius: 25px ;
+    padding: 30px;
+    margin: 40px 0 20px 20px;
+}
+.cash-txt{
+    padding: 30px 10px;
+    color: #fff;
+    font-family: Arial;
+}
+.cash-txt h1{
+    padding: 40px 0;
+    font-size: 1.4em;
+}
+.cash-txt a{
+    display: block;
+    text-align: center;
+    width: 150px;
+    padding: 15px 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    border: none;
+    background: white;
+    color: black;
+    white-space: nowrap;
+}
+.cash-img::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+.cash-img img{
+    width: 200px;
+    height: 140px;
+    object-fit: contain;
+    float: right;
+}
+.help-txt h1{
+    font: 1.2em Arial;
+    padding: 10px 0 ;
+}
+.help-txt h2{
+    color: #646060;
+    font-family:Arial;
+}
+.help-img img{
+    height: 100px;
+    object-fit: cover;
+}
+.help-icon p{
+    display: none;
+}
+.card-container{
+    padding: 30px 0;
+}
+.card-img1 p{
+    color: #474646;
+    padding: 10px 0;
+}
+.card-txt h4{
+    padding: 30px;
+    font:549 1.2em Arial ;
+    color: #474646;
+}
+@media only screen and (min-width: 1000px) {
+    .mobil{
+        display: none;
+    }
+    .desktop{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .desktop > *:hover{
+        cursor: pointer;
+    }
+    #logo img{
+        width: 120px;
+        height: 80px;
+        object-fit: contain;
+        margin: 10px;
+    }
+    #phone{
+        border: none;
+    }
+    .contact{
+        justify-content: center;
+        padding-right: 50px;
+    }
+    #lang{
+        border-left: 1px solid #646060;
+        border-right: 1px solid #646060;
+        padding: 0px 10px 0 10px;
+    }
+    .contact button{
+        text-align: center;
+        width: 150px;
+        padding: 12px 0;
+        border-radius: 8px;
+        border: none;
+        color: white;
+        background: #0355cc;
+    }
+    .desktop-menu{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    menu{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+    }
+    menu li a{
+        font: 510 1.1em Arial;
+    }
+    header menu li a:hover{
+        color: #0355cc;
+    }
+    .contact button:hover{
+        opacity: 90%;
+    }
+    .contact button i{
+        color: white;
+        text-align: center;
+        padding-right: 15px;
+    }
+    .main-cash{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .cash-txt h1{
+    padding: 40px 0;
+    font-size: 2em;
+    }
+    
+    .help-txt h1{
+        padding: 25px 0;
+        font: 500 1.5em Arial;
+    }
+    .help-img img{
+        height: 170px;
+        object-fit: cover;
+}
+    .help-icon p{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 30px;
+        border-radius: 50%;
+        background: #f0eeee;
+        width:40px ;
+        height:40px ;
+    }
+}
